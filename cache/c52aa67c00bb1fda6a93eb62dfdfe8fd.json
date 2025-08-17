@@ -1,0 +1,69 @@
+{
+  "timestamp": 1755440325.540754,
+  "url": "streams::https://youtu.be/LBAMUU1ku4E",
+  "data": {
+    "audioLanguages": [
+      {
+        "code": "hi",
+        "name": "HI (Dubbed)",
+        "quality": "Medium Quality"
+      }
+    ],
+    "videoQualities": [
+      {
+        "value": "1080p",
+        "label": "Full HD",
+        "resolution": "1920x1080",
+        "fileSize": "~800MB",
+        "recommended": true
+      },
+      {
+        "value": "720p",
+        "label": "HD",
+        "resolution": "1280x720",
+        "fileSize": "~400MB",
+        "recommended": false
+      },
+      {
+        "value": "480p",
+        "label": "Standard",
+        "resolution": "854x480",
+        "fileSize": "~200MB",
+        "recommended": false
+      },
+      {
+        "value": "360p",
+        "label": "Low",
+        "resolution": "640x360",
+        "fileSize": "~100MB",
+        "recommended": false
+      }
+    ],
+    "audioQualities": [
+      {
+        "value": "145kbps",
+        "label": "145kbps",
+        "fileSize": "~3MB",
+        "recommended": false
+      },
+      {
+        "value": "129kbps",
+        "label": "129kbps",
+        "fileSize": "~3MB",
+        "recommended": false
+      },
+      {
+        "value": "74kbps",
+        "label": "74kbps",
+        "fileSize": "~2MB",
+        "recommended": false
+      },
+      {
+        "value": "56kbps",
+        "label": "56kbps",
+        "fileSize": "~1MB",
+        "recommended": false
+      }
+    ]
+  }
+}

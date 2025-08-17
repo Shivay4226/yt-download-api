@@ -1,0 +1,5 @@
+# Ignore sensitive files
+cookies.txt
+
+# Ignore environment files
+.env
